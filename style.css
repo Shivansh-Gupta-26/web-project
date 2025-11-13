@@ -1,0 +1,68 @@
+div{
+      color: rgb(0, 0, 0);
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    height: 50px;
+    width: 500px;
+    border: 50px;
+    margin: 50px;
+    
+}
+
+
+#box1 {
+    color: rgb(0, 0, 0);
+    background-color: rgb(240, 240, 113);
+    text-align: center;
+    height: 380px;
+    width: 300px;
+    border: 5px;
+    margin: 50px;
+        display: inline-block;
+}
+
+
+#box2 {
+    color: rgb(0, 0, 0);
+    background-color: rgb(123, 2, 85);
+    text-align:center;
+    height: 380px;
+    width: 300px;
+    border: 5px;
+    margin: 50px;
+        display: inline-block;
+    
+}
+
+
+
+#box3 {
+    color: rgba(0, 0, 0);
+    background-color: rgb(127, 197, 211);
+    text-align: center;
+    height: 380px;
+    width: 300px;
+    border: 5px;
+    margin: 50px;
+        display: inline-block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
